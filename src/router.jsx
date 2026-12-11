@@ -49,4 +49,16 @@ export const router = createBrowserRouter([
       { path: "contact", lazy: lazyPage(() => import("src/pages/shapeshop/ContactPanel")) },
     ],
   },
+  {
+    path: "/resumescanner",
+    lazy: lazyPage(() => import("src/pages/resumescanner/PageLayoutResumeScanner")),
+    errorElement: <ErrorPage />,
+    children: [
+      { index: true, lazy: lazyPage(() => import("src/pages/resumescanner/HomePanel")) },
+      { path: "screenshots", lazy: lazyPage(() => import("src/pages/resumescanner/Screenshots")) },
+      { path: "how-it-works", lazy: lazyPage(() => import("src/pages/resumescanner/HowItWorks")) },
+      { path: "model", lazy: lazyPage(() => import("src/pages/resumescanner/Model")) },
+      { path: "contact", lazy: lazyPage(() => import("src/pages/resumescanner/ContactPanel")) },
+    ],
+  },
 ]);

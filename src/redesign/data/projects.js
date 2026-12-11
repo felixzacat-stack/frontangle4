@@ -80,7 +80,10 @@ export const projects = [
       "**RAG**: local embeddings, vector search, query decomposition",
       "Prompt-injection checks, anonymised scoring",
     ],
-    links: [{ kind: "liveDemo", href: AKS_URL + "resumescanner/", external: true, mayBeOffline: true }],
+    links: [
+      { kind: "projectPage", href: "/resumescanner/" },
+      { kind: "liveDemo", href: AKS_URL + "resumescanner/", external: true, mayBeOffline: true },
+    ],
   },
   {
     id: "art",

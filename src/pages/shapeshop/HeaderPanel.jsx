@@ -23,6 +23,18 @@ const MENU_ITEMS = [
 ];
 
 export default function HeaderPanel() {
+    return (
+        <ProjectHeader
+            title={<img id="header-title-shapeshop" src={bannerImage} alt={"Shape Shop"}/>}
+            blurb="An e-commerce platform for small and medium sized companies to administer their product catalog."
+            menuItems={MENU_ITEMS}
+        />
+    );
+}
+
+// The header of a project sub-site (Shape Shop, Resume Scanner): title, blurb, and a menu that collapses into a
+// hamburger below the tablet breakpoint. Styled by HeaderPanel.scss; the navbar colour comes from the site's wrapper.
+export function ProjectHeader({title, blurb, menuItems}) {
     const location = useLocation();
     // Below the tablet breakpoint the menu items collapse into a hamburger,
     // mirroring the main site's Nav.jsx.
@@ -34,10 +46,10 @@ export default function HeaderPanel() {
     return (
         <div id="header">
             <div id="header-container">
-                <img id="header-title-shapeshop" src={bannerImage} alt={"Shape Shop"}/>
+                {title}
             </div>
             <div id="header-blurb">
-                An e-commerce platform for small and medium sized companies to administer their product catalog.
+                {blurb}
             </div>
             <hr/>
 
@@ -55,7 +67,7 @@ export default function HeaderPanel() {
                                 <span/><span/><span/>
                             </button>
                         </li>
-                        {MENU_ITEMS.map((item) => (
+                        {menuItems.map((item) => (
                             <li key={item.to} className={"ss-menu-item " + activeClass(item.to)}>
                                 <Link to={item.to}>
                                     <p variant={"body1"}>{item.label}</p>
@@ -81,7 +93,7 @@ export default function HeaderPanel() {
                 </div>
                 {menuOpen && (
                     <ul className="ss-hamburger-menu">
-                        {MENU_ITEMS.map((item) => (
+                        {menuItems.map((item) => (
                             <li key={item.to} className={activeClass(item.to)}>
                                 <Link to={item.to} onClick={() => setMenuOpen(false)}>{item.label}</Link>
                                 {item.subItems && (
