@@ -11,6 +11,11 @@ import bisAdmin from "src/pages/bis/img/bis-admin-bookings.png";
 import psMap from "src/pages/petsitter/img/petsitter-map.png";
 import psProfile from "src/pages/petsitter/img/petsitter-profile.png";
 import psEdit from "src/pages/petsitter/img/petsitter-edit-profile.png";
+import rsCandidate from "src/pages/resumescanner/img/rs-candidate.png";
+import rsRanking from "src/pages/resumescanner/img/rs-ranking.png";
+import rsRetrieval from "src/pages/resumescanner/img/rs-retrieval.png";
+import rsHowItWorks from "src/pages/resumescanner/img/rs-how-it-works.png";
+import rsSite from "src/pages/resumescanner/img/rs-site.png";
 import art from "src/pages/artGallery/art1.png";
 import artGallery from "src/pages/artGallery/art-gallery.png";
 import artEventHorizon from "src/pages/artGallery/art-detail-event-horizon.png";
@@ -63,15 +68,19 @@ export const projects = [
     links: [],
   },
   {
-    id: "icharts",
-    name: "Iceberg Charts",
-    images: [ic1, ic2, ic3, ic4, ic5, ic6, ic7, ic8, ic9, ic10, ic11, ic12, ic13, ic14],
-    textKey: "previous-ic",
+    id: "resumescanner",
+    gallery: "single",
+    name: "Resume Scanner",
+    images: [rsCandidate, rsRanking, rsRetrieval, rsHowItWorks, rsSite],
+    stack: ["React", "TypeScript", "Spring Boot", "Claude API", "RAG", "Embeddings", "H2"],
+    textKey: "previous-rs",
     bullets: [
-      "XY Charts", "Pie Charts", "Area Charts", "Bubble Charts",
-      "Candlestick Charts", "Bar Charts", "Stacked Charts",
+      "React, TypeScript, Spring Boot",
+      "Anthropic Java SDK (Claude, structured outputs)",
+      "**RAG**: local embeddings, vector search, query decomposition",
+      "Prompt-injection checks, anonymised scoring",
     ],
-    links: [{ kind: "projectPage", href: "/icharts/" }],
+    links: [{ kind: "liveDemo", href: AKS_URL + "resumescanner/", external: true, mayBeOffline: true }],
   },
   {
     id: "art",
@@ -96,6 +105,17 @@ export const projects = [
       "Azure Cloud (AKS)",
     ],
     links: [{ kind: "liveDemo", href: AKS_URL + "bis/", external: true, mayBeOffline: true }],
+  },
+  {
+    id: "icharts",
+    name: "Iceberg Charts",
+    images: [ic1, ic2, ic3, ic4, ic5, ic6, ic7, ic8, ic9, ic10, ic11, ic12, ic13, ic14],
+    textKey: "previous-ic",
+    bullets: [
+      "XY Charts", "Pie Charts", "Area Charts", "Bubble Charts",
+      "Candlestick Charts", "Bar Charts", "Stacked Charts",
+    ],
+    links: [{ kind: "projectPage", href: "/icharts/" }],
   },
 ];
 

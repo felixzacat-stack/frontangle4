@@ -107,11 +107,11 @@ function Case({ project: p, index: i }) {
         <p className="rd-case__tagline">{t(`rd.projects.${p.id}.tagline`)}</p>
       </div>
       <div className="rd-case__body">
-        <p>{t(p.textKey)}</p>
+        <p>{withBold(t(p.textKey))}</p>
         {p.bullets && (
           <ul className="rd-checklist">
             {p.bullets.map((b) => (
-              <li key={b}>{b}</li>
+              <li key={b}>{withBold(b)}</li>
             ))}
           </ul>
         )}
@@ -125,6 +125,13 @@ function Case({ project: p, index: i }) {
       </div>
     </Reveal>
   );
+}
+
+// Renders **text** in project descriptions and bullets as bold (no HTML in the strings).
+function withBold(text) {
+  return text
+    .split(/\*\*(.+?)\*\*/)
+    .map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part));
 }
 
 // One big image and the next two as thumbnails. Every few seconds (randomly, so the

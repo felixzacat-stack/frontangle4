@@ -75,6 +75,9 @@ const en = {
     icharts: {
       tagline: "Charting library for Java",
     },
+    resumescanner: {
+      tagline: "AI resume screening with RAG",
+    },
   },
   services: {
     title: "Services",
@@ -185,6 +188,9 @@ const de = {
     },
     icharts: {
       tagline: "Diagrammbibliothek für Java",
+    },
+    resumescanner: {
+      tagline: "KI-Lebenslauf-Screening mit RAG",
     },
   },
   services: {

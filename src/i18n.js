@@ -36,9 +36,12 @@ const resources = {
             "previous-bis-header": "Berlin Industrial Stories",
             "previous-bis":
                 `Berlin Industrial Stories is the website for a Berlin tour guide who shows people the city's industrial heritage: the suburbs, the factories and the hinterland. It started life as a Substack blog. Visitors can read the stories, book a place on a tour or ask for a private tour, and buy prints, books and t-shirts in the shop. Behind it is an admin screen for writing stories in a rich-text editor and managing tours, dates, bookings and orders, with confirmation emails at every step.`,
+            "previous-rs-header": "Resume Scanner",
+            "previous-rs":
+                `Resume Scanner is a proof of concept built to explore retrieval-augmented generation (**RAG**): calling an LLM API (Claude) and searching a company handbook with embeddings and a vector store. It ranks the resumes for a job against a rubric, with the most relevant handbook passages added to each prompt.`,
             "previous-ic-header": "Iceberg Charts",
             "previous-ic":
-                `Iceberg Charts is an advanced charting library for creating charts in Java. It offers a rich set of charting features including:`,
+                `Iceberg Charts is an advanced charting library for creating charts in Java, which I started in 2015. It offers a rich set of charting features including:`,
             "previous-rc":
                 `My charting application is a continuous 'work in progress' written entirely in react-JS along with some third party components <strong> [NOTE: Currently Out of Date] </strong>`,
             "previous-bl-header": "Blog",
@@ -124,8 +127,11 @@ const resources = {
             "previous-bis-header": "Berlin Industrial Stories",
             "previous-bis":
                 `Berlin Industrial Stories ist die Website eines Berliner Stadtführers, der das industrielle Erbe der Stadt zeigt: die Vororte, die Fabriken und das Hinterland. Angefangen hat sie als Substack-Blog. Besucher können die Geschichten lesen, einen Platz auf einer Tour buchen oder eine private Tour anfragen und im Shop Drucke, Bücher und T-Shirts kaufen. Dahinter steht ein Admin-Bereich, in dem Geschichten in einem Rich-Text-Editor geschrieben und Touren, Termine, Buchungen und Bestellungen verwaltet werden, mit Bestätigungs-E-Mails bei jedem Schritt.`,
+            "previous-rs-header": "Resume Scanner",
+            "previous-rs":
+                `Resume Scanner ist ein Proof of Concept, mit dem ich Retrieval-Augmented Generation (**RAG**) erkunde: Aufrufe einer LLM-API (Claude) und die Suche in einem Firmenhandbuch mit Embeddings und einem Vektorspeicher. Die App ordnet die Lebensläufe für eine Stelle anhand eines Bewertungsrasters und gibt jedem Prompt die passendsten Handbuch-Passagen mit.`,
             "previous-ic-header": "Iceberg Charts",
-            "previous-ic": `Iceberg Charts ist eine fortschrittliche Diagrammbibliothek zum Erstellen von Diagrammen in Java. Sie bietet eine Vielzahl von Diagrammfunktionen, darunter:`,
+            "previous-ic": `Iceberg Charts ist eine fortschrittliche Diagrammbibliothek zum Erstellen von Diagrammen in Java, die ich 2015 begonnen habe. Sie bietet eine Vielzahl von Diagrammfunktionen, darunter:`,
             "previous-rc": `Meine Charting-Anwendung ist ein kontinuierliches „Work in Progress“, das zusammen mit einigen Komponenten von Drittanbietern vollständig in React-JS geschrieben wurde <strong> [HINWEIS: Derzeit veraltet] </strong>`,
             "previous-bl-header": "Blog",
             "previous-bl": `In meinem Blog schreibe ich über Javascript und Javascript-Frameworks, Java-Swing-Komponenten, Projekte, an denen ich arbeite, Probleme, auf die ich gestoßen bin, und technische Reviews.`,
