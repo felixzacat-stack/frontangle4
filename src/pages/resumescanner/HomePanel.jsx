@@ -1,20 +1,7 @@
 import { Link } from "react-router-dom";
 import LiveSiteLink from "src/pages/shapeshop/LiveSiteLink";
-import Carousel from "src/pages/shapeshop/Carousel";
 import { DEMO_URL } from "./PageLayoutResumeScanner";
-import candidate from "./img/rs-candidate.png";
-import ranking from "./img/rs-ranking.png";
-import retrieval from "./img/rs-retrieval.png";
-import injection from "./img/rs-injection.png";
-import site from "./img/rs-site.png";
-
-const IMAGES = [
-  { src: candidate, alt: "A candidate's scores per criterion, each backed by quotes from the resume" },
-  { src: ranking, alt: "Candidates ranked against the job's rubric, with blind review on" },
-  { src: retrieval, alt: "Retrieval explorer: vector search over the company handbook" },
-  { src: injection, alt: "Hidden text and prompt injection in a PDF resume, flagged for a human" },
-  { src: site, alt: "The fictional company's public site, the corpus that retrieval searches" },
-];
+import pipeline from "./img/rs-pipeline.png";
 
 export default function HomePanel() {
   return (
@@ -37,9 +24,13 @@ export default function HomePanel() {
         <li>Prompt-injection checks, anonymised scoring</li>
       </ul>
 
-      <div className="rs-carousel">
-        <Carousel images={IMAGES} />
-      </div>
+      <a href={pipeline} target="_blank" rel="noreferrer" title="Open full size">
+        <img
+          className="model-diagram rs-pipeline"
+          src={pipeline}
+          alt="Resume Scanner pipeline: startup, posting a job, rubric suggestion, uploading resumes and analysis"
+        />
+      </a>
 
       <p>
         See <Link to="/resumescanner/how-it-works">how it works</Link>, browse the{" "}

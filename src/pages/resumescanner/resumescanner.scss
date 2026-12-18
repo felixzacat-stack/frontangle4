@@ -23,8 +23,14 @@
     max-width: 52em;
   }
 
-  .rs-carousel {
-    max-width: 900px;
+  // The pipeline diagram on the home panel is wider than the 52em text column:
+  // show it at its natural width (1022px), or the page width minus the panel's
+  // 30px margins on smaller screens. (.model-diagram caps width and height.)
+  .rs-pipeline {
+    width: min(1022px, calc(100vw - 60px));
+    max-width: none;
+    max-height: none;
+    margin: 1.5em 0;
   }
 
   .rs-steps {
